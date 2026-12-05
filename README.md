@@ -1,67 +1,7 @@
-# jekyllBear
+# Hello there!
 
-## An easy to use, minimal, text focused Jekyll theme
+You're reading this page because you have decided to have a peak behind the curtain. Well, Dorothy, the first thing you should know is that the curtain in this case uses the [JekyllBear theme](https://raw.githubusercontent.com/Knhash/jekyllBear/) released as open source under the terms of the [MIT License](https://opensource.org/licenses/MIT).
 
-[Bear Blog](https://bearblog.dev/) is *"a blogging platform where words matter most"*. 
-
-This is a port of it's theme to Jekyll, with some tweaks. So you can use GitHub Pages to host your blog while getting the same awesome Bear Blog feels.
-
-**Stop worrying about the style, focus on your writing.**
-
-- Looks great on *any* device
-- Tiny, optimized, and awesome pages, with [a 100 on PageSpeed Insights](https://pagespeed.web.dev/report?url=https%3A%2F%2Fknhash.in%2FjekyllBear%2F)
-- No trackers, ads, or scripts, *did I mention minimal already?*
-- Auto light and dark themes
-- Tag support, to filter blog pages
-- Quick, *15 minute* setup
-- Gallery view for your images
-- Code highlighting
-- **Life in Weeks visualization** - Interactive timeline of your life events
-- **IBM Plex Mono typography** - Consistent monospace font across all elements
-- **Pine Forest color palette** - Cool, nature-inspired greens with automatic dark mode
-
-## Screenshots
-
-### Home
-![Home](https://raw.githubusercontent.com/Knhash/jekyllBear/master/assets/images/JBHome.png?raw=true "Home") 
-
-### Blog
-![Blog](https://raw.githubusercontent.com/Knhash/jekyllBear/master/assets/images/JBBlog.png?raw=true "Blog") 
-
-### Long Form
-![LongForm](https://raw.githubusercontent.com/Knhash/jekyllBear/master/assets/images/JBLongForm.png?raw=true "LongForm") 
-
-### Poetry
-![Poetry](https://raw.githubusercontent.com/Knhash/jekyllBear/master/assets/images/JBPoetry.png?raw=true "Poetry")
-
-### Life
-![Life](https://raw.githubusercontent.com/Knhash/jekyllBear/master/assets/images/JBLife.png?raw=true "Life")
-
-## Installation
-
-Add this line to your Jekyll site's `Gemfile`:
-
-```ruby
-gem "jekyll-bear-theme"
-```
-
-And add this line to your Jekyll site's `_config.yml`:
-
-```yaml
-theme: jekyll-bear-theme
-```
-
-And then execute:
-
-    $ bundle
-
-Or install it yourself as:
-
-    $ gem install jekyll-bear-theme
-
-### Design Philosophy
-
-jekyllBear now features a **monospace-first design** with IBM Plex Mono typography, creating a technical yet natural aesthetic. The pine forest color palette provides visual tranquility while maintaining excellent readability across light and dark modes, evoking the calm and focus of a peaceful woodland environment.
 
 ### Customization
 
@@ -155,5 +95,4 @@ To add a custom directory to your theme-gem, please edit the regexp in `jekyllBe
 
 ## License
 
-The theme is available as open source under the terms of the [MIT License](https://opensource.org/licenses/MIT).
 

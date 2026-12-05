@@ -4,7 +4,7 @@
 title: Yonderist
 description: an old-fashioned blog
 # baseurl: "/jekyllBear" # the subpath of your site, e.g. /blog/
-url: "https://yonder.ist" # the base hostname & protocol for your site
+# url: "https://yonder.ist" # the base hostname & protocol for your site
 # host: 0.0.0.0
 
 
@@ -46,7 +46,7 @@ defaults:
 
 # baseurl: ""
 permalink: /blog/:slug
-timezone: America/New_York
+timezone: America/Chicago
 future: false
 
 # exclude:
