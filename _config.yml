@@ -45,7 +45,7 @@ defaults:
       layout: tagged
 
 # baseurl: ""
-permalink: /blog/:slug
+permalink: /:slug
 timezone: America/Chicago
 future: false
 
@@ -55,8 +55,8 @@ future: false
 
 # exclude: [vendor]
 
-Blog: /blog
-Life: /life
+# Blog: /blog
+# Life: /life
 
 # Add general links to site pages here
 links:
