@@ -12,10 +12,10 @@ description: an old-fashioned blog
 # more settings
 
 plugins:
-  - jekyll-redirect-from
+  - jekyll-paginate
 
-whitelist:
-  - jekyll-redirect-from
+paginate: 10            # change to 20 if you prefer
+paginate_path: "/page:num/"
 
 markdown: kramdown
 
