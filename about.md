@@ -1,0 +1,6 @@
+---
+layout: page
+title: about
+---
+
+I grew up on the Bayou Teche in south Louisiana. My father's parents lived nearby, on what is known as the Irish Bend of the bayou, named (as always) for wealthy plantation owners whose family still had a grip on the area. My grandparents lived on a small holding which belonged to the company for which they worked. (After my grandfather died and my grandmother was on her own, the company evicted her from what had been her home for 50 years.) Behind the house in what had once been a place for horses and chickens there were cane fields. Across the road was cane fields. Bounding those cane fields across the road was a tree line. Quite often, when my grandfather told a story, he would reference it as having occurred "over yonder," and he would wave toward that distant tree line. As a child, yonder was a place, a land filled with people doing the things my grandfather described. Yonder is, along with Richard Scarry books like _What Do People Do All Day?_ and Dr. Seuss books like _Why Won't They Put Me in the Zoo?_ were the rocks that founded my imagination. 

@@ -34,17 +34,6 @@ life.md     -> Life in weeks visualization page (optional)
 404.html    -> When a page is not available
 ```
 
-You will need to update `_config.yml`. Copy over the lines after
-
-```
-#########################
-# more settings
-```
-in the `_config.yml` present in this repository to your website repository `_config.yml`.
-
-Any new links you want to add to the navbar goes here, towards the end.
-This also defines the bits about tags and filtering.
-
 ### Life in Weeks Feature
 
 To use the new Life in Weeks visualization:
