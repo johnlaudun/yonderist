@@ -5,7 +5,7 @@
    FONTS & IMPORTS
    ============================================================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:ital,wght@0,300;0,400;0,700;1,200;1,400;1,700&family=Inconsolata:wght@200..900&display=swap");
 
 /* =============================================================================
    CSS CUSTOM PROPERTIES (VARIABLES)
@@ -16,9 +16,9 @@
     --width: 720px;
     
     /* Typography */
-    --font-main: 'IBM Plex Mono', monospace;
-    --font-secondary: 'IBM Plex Mono', monospace;
-    --font-monospace: 'IBM Plex Mono', monospace;
+    --font-main: 'Fira Sans Condensed', Helvetica Neue, sans-serif;
+    --font-secondary: 'Fira Sans Condensed', Helvetica Neue, sans-serif;
+    --font-monospace: 'Inconsolata', monospace;
     --font-scale: 0.9em;
     
     /* Spacing */
@@ -118,9 +118,9 @@ strong, b {
 a {
     color: var(--link-color);
     font-family: var(--font-main);
+    font-weight: bold;
     cursor: pointer;
     text-decoration: none;
-    border-bottom: 3px solid var(--main-color);
     transition: all var(--transition-fast) ease;
 }
 
