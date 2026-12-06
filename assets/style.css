@@ -213,6 +213,27 @@ footer > span:has(a[href="https://bearblog.dev"]) {
    CONTENT ELEMENTS
    ============================================================================= */
 
+   /* 3em between the bottom of the post above and this post's header */
+article.post + article.post {
+  margin-top: 3em;
+}
+
+/* the date sits on its own line, just above the H2 */
+article.post time {
+  display: block;
+  margin: 0 0 0.25em;
+}
+
+/* remove the H2's default margins so the spacing is controlled by the rules here */
+article.post header h2 {
+  margin: 0;
+}
+
+/* 1em between the header and the first element of the post content */
+article.post > header + * {
+  margin-top: 1em;
+}
+
 hr {
     border: 0;
     border-top: 1px dashed var(--border-color);
@@ -229,7 +250,8 @@ blockquote {
     font-style: italic;
 }
 
-.article p {
+
+article.post p {
     line-height: 1.1em;
 }
 /* =============================================================================
