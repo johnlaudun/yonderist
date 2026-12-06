@@ -204,6 +204,9 @@ blockquote {
     font-style: italic;
 }
 
+.article p {
+    line-height: 1.25em;
+}
 /* =============================================================================
    CODE & SYNTAX HIGHLIGHTING
    ============================================================================= */
@@ -267,7 +270,7 @@ ul.blog-posts li a:visited {
 time {
     font-style: normal;
     text-transform: uppercase;
-    font-size: 0.5em;
+    font-size: 0.75em;
 }
 
 /* =============================================================================
