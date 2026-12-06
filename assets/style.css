@@ -185,9 +185,8 @@ a:visited {
   gap: 1rem;    /* spacing between links */
 }
 
-header {
-    /* margin-bottom: var(--spacing-lg); */
-    padding-bottom: 0;
+.site-header {
+    margin-bottom: 5em;
 }
 
 nav a {
@@ -209,11 +208,8 @@ footer > span:has(a[href="https://bearblog.dev"]) {
     display: none;
 }
 
-/* =============================================================================
-   CONTENT ELEMENTS
-   ============================================================================= */
-
-   /* 3em between the bottom of the post above and this post's header */
+/* CONTENT ELEMENTS */
+/* 3em between the bottom of the post above and this post's header */
 article.post + article.post {
   margin-top: 3em;
 }
