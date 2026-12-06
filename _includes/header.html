@@ -1,20 +1,11 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
     
-<header>
+<header class="site-header">
     <h1 class="title"><a href="{{ site.url }}">{{ site.title }}</a></h1>
     <nav>
-        <p>
+        <p class="site-nav">
             <a href="{{ site.url }}/about.html">About</a>
-            <!-- <a href="{{ site.url }}{{ site.Life }}">Life</a> -->
-        
-            {% for link in site.links %}
-                <a href="{{ site.url }}{{ link[1] }}">{{ link[0] }}</a>
-            {% endfor %}
-            
-            {% for link in site.special_links %}
-                    <a href="{{ link[1] }}">[{{ link[0] }}]</a>
-            {% endfor %}
         </p>
     </nav>
 </header>

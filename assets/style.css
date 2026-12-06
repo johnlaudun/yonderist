@@ -164,6 +164,25 @@ a:visited {
    LAYOUT COMPONENTS
    ============================================================================= */
 
+.site-header {
+  display: flex;
+  flex-wrap: wrap; /* nav drops below the title on narrow screens */
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.site-header .title {
+  margin: 0;    /* removes the default heading margin */
+}
+
+.site-header .site-nav p {
+  margin: 0;    /* removes the default paragraph margin */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;    /* spacing between links */
+}
+
 header {
     /* margin-bottom: var(--spacing-lg); */
     padding-bottom: 0;
