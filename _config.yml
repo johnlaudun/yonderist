@@ -1,15 +1,5 @@
-###########
-# site.title
-
-title: Yonderist
-description: an old-fashioned blog
-# baseurl: "/jekyllBear" # the subpath of your site, e.g. /blog/
-# url: "https://yonder.ist" # the base hostname & protocol for your site
-# host: 0.0.0.0
-
-
-#########################
-# more settings
+title: Yonder.ist
+description: all who yonder are not lost
 
 plugins:
   - jekyll-paginate
