@@ -221,7 +221,7 @@ article.post + article.post {
 /* the date sits on its own line, just above the H2 */
 article.post time {
   display: block;
-  margin: 0 0 0.25em;
+  margin: 0;
 }
 
 /* remove the H2's default margins so the spacing is controlled by the rules here */
@@ -231,7 +231,7 @@ article.post header h2 {
 
 /* 1em between the header and the first element of the post content */
 article.post > header + * {
-  margin-top: 1em;
+  margin-top: 0.5em;
 }
 
 hr {
@@ -252,7 +252,7 @@ blockquote {
 
 
 article.post p {
-    line-height: 1.1em;
+    line-height: 1.2em;
 }
 /* =============================================================================
    CODE & SYNTAX HIGHLIGHTING
