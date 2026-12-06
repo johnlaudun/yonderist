@@ -1,11 +1,13 @@
-/* =============================================================================
-   JEKYLL BEAR THEME - PINE FOREST AESTHETIC
-   ============================================================================= */
+/* Yonder Theme 
+based on JEKYLL BEAR THEME - PINE FOREST AESTHETIC
+by https://knhash.in/
+*/
+
 /* =============================================================================
    FONTS & IMPORTS
    ============================================================================= */
-
 @import url("https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:ital,wght@0,300;0,400;0,700;1,200;1,400;1,700&family=Inconsolata:wght@200..900&display=swap");
+
 
 /* =============================================================================
    CSS CUSTOM PROPERTIES (VARIABLES)
@@ -13,13 +15,13 @@
 
 :root {
     /* Layout */
-    --width: 720px;
+    --width: 700px;
     
     /* Typography */
     --font-main: 'Fira Sans Condensed', Helvetica Neue, sans-serif;
     --font-secondary: 'Fira Sans Condensed', Helvetica Neue, sans-serif;
     --font-monospace: 'Inconsolata', monospace;
-    --font-scale: 0.9em;
+    --font-scale: 1em;
     
     /* Spacing */
     --spacing-xs: 5px;
@@ -88,7 +90,7 @@ body {
     font-family: var(--font-secondary);
     font-size: var(--font-scale);
     margin: auto;
-    padding: var(--spacing-md);
+    padding: var(--spacing-sm);
     max-width: var(--width);
     text-align: left;
     background-color: var(--background-color);
@@ -135,27 +137,25 @@ a:visited {
 }
 
 /* External link marker */
-a[href^="http"]:where(:not([href*="knhash.in/"])):not(:has(img))::after {
+/* a[href^="http"]:where(:not([href*="knhash.in/"])):not(:has(img))::after {
     content: "↗";
     font-family: var(--font-monospace);
-}
+} */
 
 .title:hover {
     text-decoration: none;
 }
 
 .title h1 {
+    font-size: 2em;
+    font-weight: 300;
+}
+
+.header h2 {
     font-size: 1.5em;
+    padding-top: 2em 0 0 0;
 }
 
-h2 {
-    font-size: 1.25em;
-    padding-top: 2em;
-}
-
-h2 a:hover {
-    text-decoration: none;
-}
 /* =============================================================================
    LAYOUT COMPONENTS
    ============================================================================= */
@@ -264,7 +264,7 @@ ul.blog-posts li a:visited {
     color: var(--visited-color);
 }
 
-i time {
+time {
     font-style: normal;
     text-transform: uppercase;
     font-size: 0.5em;
