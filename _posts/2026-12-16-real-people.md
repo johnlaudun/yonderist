@@ -1,7 +1,7 @@
 ---
 layout: post
 title: “What Are People For?”
-date: 2026-11-23
+date: 2026-12-16
 tags:
   - ideas
 ---
