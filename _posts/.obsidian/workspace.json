@@ -11,10 +11,14 @@
             "id": "d3b113bcd1cd3984",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "2026-12-16-real-people.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "2026-12-16-real-people"
             }
           }
         ]
@@ -183,7 +187,8 @@
   },
   "active": "d3b113bcd1cd3984",
   "lastOpenFiles": [
-    "Untitled.md",
+    "2026-11-23-selkies.md",
+    "2026-12-16-real-people.md",
     "2026-12-06-xenobots.md"
   ]
 }
