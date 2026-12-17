@@ -6,7 +6,7 @@ by https://knhash.in/
 /* =============================================================================
    FONTS & IMPORTS
    ============================================================================= */
-@import url("https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:ital,wght@0,300;0,400;0,700;1,200;1,400;1,700&family=Inconsolata:wght@200..900&display=swap");
+/* @import url("https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:ital,wght@0,300;0,400;0,700;1,200;1,400;1,700&family=Inconsolata:wght@200..900&display=swap"); */
 
 
 /* =============================================================================
@@ -18,9 +18,8 @@ by https://knhash.in/
     --width: 700px;
     
     /* Typography */
-    --font-main: 'Fira Sans Condensed', Helvetica Neue, sans-serif;
-    --font-secondary: 'Fira Sans Condensed', Helvetica Neue, sans-serif;
-    --font-monospace: 'Inconsolata', monospace;
+    --font-main: "Helvetica Neue", Verdana,sans-serif;
+    --font-monospace: 'Inconsolata', "Monaco", monospace;
     --font-scale: 1em;
     
     /* Spacing */
